@@ -1,0 +1,30 @@
+[8/05/2026 21:05:41] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\20_Lista.pdf (Nombre resuelto: 20_Lista.pdf)
+[8/05/2026 21:05:41] Archivo guardado con éxito: 20_Lista.pdf
+[8/05/2026 21:05:44] Petición de firma para: '20_Lista.pdf'
+[8/05/2026 21:05:45] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "http://localhost:9000/files/doc/20_Lista.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "http://localhost:9000/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "http://localhost:9000/callback-firma/20_Lista.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc4NzQ1LCJpYXQiOjE3NzgyOTIzNDUsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AFCfUtOUJblj24AnJ2S7coW2M6lI1_DYvUaxTrhUA5rEjTEkHJ_kssbCrn6wUC4r5VrEW9cBMNNe9uZ9aL0CC4RcAATd1ytL1Oio7ZBMIm_4107MgL1VEmw6MzvE2PH2HEh6gt_0L7A5kAdu45PdROkqA-fVadFa67X1vxHIzhTpsiYQ"
+}

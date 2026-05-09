@@ -1,0 +1,6 @@
+@FIRMA.Servicios.WebApi_HostAddress = http://localhost:5043
+
+GET {{FIRMA.Servicios.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

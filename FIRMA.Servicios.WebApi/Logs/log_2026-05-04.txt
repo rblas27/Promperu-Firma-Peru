@@ -1,0 +1,158 @@
+[4/05/2026 02:12:53] Petición de firma para: 'RD-0116-2026[F][F] (1).pdf'
+[4/05/2026 02:12:54] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "http://localhost:9000/files/doc/RD-0116-2026%5BF%5D%5BF%5D%20%281%29.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "http://localhost:9000/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "http://localhost:9000/callback-firma/RD-0116-2026%5BF%5D%5BF%5D%20%281%29.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc3OTY1MTc0LCJpYXQiOjE3Nzc4Nzg3NzQsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.ACKnbA0JluM1HX7gXxHx5zD3ZD6TDWy0c-vBGjzHKzP9yW7bT23qgIkKH_bdtynG810qb5kyT9Feihzs-KRwYunLAD8WmlSPh5is4PagqEkTsa45SyToZELIhVMbKGCfRDHBcy4ZRBqZzUIHkNzjXf3oAy-KhREdVowlIulwQBAdpSI6"
+}
+[4/05/2026 04:36:16] Petición de firma para: 'EXP_931f8b3f_EXP_d797e2b0_Agenda_Outlook_01_al_24_Abril_2026 (3).pdf'
+[4/05/2026 04:36:17] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "http://localhost:9000/files/doc/EXP_931f8b3f_EXP_d797e2b0_Agenda_Outlook_01_al_24_Abril_2026%20%283%29.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "http://localhost:9000/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "http://localhost:9000/callback-firma/EXP_931f8b3f_EXP_d797e2b0_Agenda_Outlook_01_al_24_Abril_2026%20%283%29.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc3OTczNzc3LCJpYXQiOjE3Nzc4ODczNzcsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AI_KPvO2SrGXIHLvYly5uWohiefyDi20_7oV1IO4IyEpw1IsU4N9GftFE11lNVyb8hjg3-Qp6QVrJ1o2gnY2274UATzjTol9qzztfaV7pYWfIAS6jDeC7WKTH47OqlUJ-1VwibUKJ4oyaN55u_ZlmJnxQnohvL9Umee5EHLdKY7v0_iA"
+}
+[4/05/2026 06:03:18] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\RD-0116-2026[F][F] (1)[F].pdf (Nombre resuelto: RD-0116-2026[F][F] (1)[F].pdf)
+[4/05/2026 06:03:18] Archivo guardado con éxito: RD-0116-2026[F][F] (1)[F].pdf
+[4/05/2026 06:03:21] Petición de firma para: 'RD-0116-2026[F][F] (1)[F].pdf'
+[4/05/2026 06:03:21] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "http://localhost:9000/files/doc/RD-0116-2026%5BF%5D%5BF%5D%20%281%29%5BF%5D.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "http://localhost:9000/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "http://localhost:9000/callback-firma/RD-0116-2026%5BF%5D%5BF%5D%20%281%29%5BF%5D.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc3OTc5MDAyLCJpYXQiOjE3Nzc4OTI2MDIsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AQq-N4CkJbVvr9VumNobP7rbzIsdKj4UHhmvAudEwKjQG9dO910bfX_XTBpzCF32bNa48JSW4ttYOO1Cq8Ggb_3-ActtbnJj6BpA8nOOPwgwJDpxfO5Kjzqaos1EEFFEDw_PV5SyuB8RYBihhZDFNu7ulna_hmMwfy8uFsn3seLgEMa0"
+}
+[4/05/2026 06:56:51] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\Licencia00000748-202....pdf (Nombre resuelto: Licencia00000748-202....pdf)
+[4/05/2026 06:56:51] Archivo guardado con éxito: Licencia00000748-202....pdf
+[4/05/2026 06:56:59] Petición de firma para: 'Licencia00000748-202....pdf'
+[4/05/2026 06:57:00] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "http://localhost:9000/files/doc/Licencia00000748-202....pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "http://localhost:9000/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "http://localhost:9000/callback-firma/Licencia00000748-202....pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc3OTgyMjIwLCJpYXQiOjE3Nzc4OTU4MjAsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AQy_5yi8aMA5ieG-ejo_Rg05bBjFKiSbGq8kqZo49FNlO9hQIwYnpiFIui7PsxXAy9tOPrT573-rea5PX9oC7m_kAahkTy2pDTf3vASGlE-_qUXPIkSkliUuRfeUhJS5T57Nut7PZIMJ0WN0RmP1HPAIp9GKtH2SxolaDsNkFAAmgFMW"
+}
+[4/05/2026 07:07:25] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\Licencia00000738-202... (6).pdf (Nombre resuelto: Licencia00000738-202... (6).pdf)
+[4/05/2026 07:07:25] Archivo guardado con éxito: Licencia00000738-202... (6).pdf
+[4/05/2026 07:11:57] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\17_Lista.pdf (Nombre resuelto: 17_Lista.pdf)
+[4/05/2026 07:11:57] Archivo guardado con éxito: 17_Lista.pdf
+[4/05/2026 07:19:07] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\MARCA_PERU_BALKANICA[F].pdf (Nombre resuelto: MARCA_PERU_BALKANICA[F].pdf)
+[4/05/2026 07:19:07] Archivo guardado con éxito: MARCA_PERU_BALKANICA[F].pdf
+[4/05/2026 07:28:39] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\Licencia00000738-202... (6).pdf (Nombre resuelto: Licencia00000738-202... (6).pdf)
+[4/05/2026 07:28:39] Archivo guardado con éxito: Licencia00000738-202... (6).pdf
+[4/05/2026 07:36:18] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\Licencia00000738-202... (11).pdf (Nombre resuelto: Licencia00000738-202... (11).pdf)
+[4/05/2026 07:36:18] Archivo guardado con éxito: Licencia00000738-202... (11).pdf
+[4/05/2026 07:42:14] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\Licencia00000738-202... (6).pdf (Nombre resuelto: Licencia00000738-202... (6).pdf)
+[4/05/2026 07:42:14] Archivo guardado con éxito: Licencia00000738-202... (6).pdf
+[4/05/2026 07:42:24] Petición de firma para: 'Licencia00000738-202... (6).pdf'
+[4/05/2026 07:42:25] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "http://localhost:9000/files/doc/Licencia00000738-202...%20%286%29.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "http://localhost:9000/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "http://localhost:9000/callback-firma/Licencia00000738-202...%20%286%29.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc3OTg0OTQ1LCJpYXQiOjE3Nzc4OTg1NDUsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AGHlQgWoPRmyRHdz4pxJncH5pOCfiHvFUfZWsE61SZBUf3Sq2RaGe87jfYSTILeR2hymdALPtnKsoBc6NjnnraFbAfQ1aKzJTfCKAMs3-HanapgBzKONdDt81ltt9dK2D6VEN_8RDOlTyMVC0K-lLr10TMfZ7IAJ52hGsfOHLSqX34QU"
+}
+[4/05/2026 07:44:40] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\RD-0116-2026[F][F] (1).pdf (Nombre resuelto: RD-0116-2026[F][F] (1).pdf)
+[4/05/2026 07:44:40] Archivo guardado con éxito: RD-0116-2026[F][F] (1).pdf

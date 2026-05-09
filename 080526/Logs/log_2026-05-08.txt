@@ -1,0 +1,454 @@
+[08/05/2026 07:36:24 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\M36_20260508162604_Licencia00000187-2026.pdf (Nombre resuelto: M36_20260508162604_Licencia00000187-2026.pdf)
+[08/05/2026 07:36:24 p.m.] Archivo guardado con éxito: M36_20260508162604_Licencia00000187-2026.pdf
+[08/05/2026 07:36:36 p.m.] Petición de firma para: 'M36_20260508162604_Licencia00000187-2026.pdf'
+[08/05/2026 07:36:37 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/M36_20260508162604_Licencia00000187-2026.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/M36_20260508162604_Licencia00000187-2026.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4MzczMzk3LCJpYXQiOjE3NzgyODY5OTcsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.Aar4cknoqYkPAJseNroH36e9SEKFnsepvdApQmGG9sWUqYdyyOwUjZfBSkQbNS8XpSuLmgfy8r0Rtu_Y5dOQBy1FAK8U9_nZlZ2DuuLD7vkb0lFi7xpghvZixJOgnVY3hLutsI6toQqgsIRPsEwNhWGkQW-4rY8lG3XsqmADBBvgF-6h"
+}
+[08/05/2026 07:40:09 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\test\Licencia00000748-202....pdf (Nombre resuelto: Licencia00000748-202....pdf)
+[08/05/2026 07:40:09 p.m.] Archivo guardado con éxito: Licencia00000748-202....pdf
+[08/05/2026 07:41:40 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\Contrato de servicio - API-Firma Digital v1.pdf (Nombre resuelto: Contrato de servicio - API-Firma Digital v1.pdf)
+[08/05/2026 07:41:40 p.m.] Archivo guardado con éxito: Contrato de servicio - API-Firma Digital v1.pdf
+[08/05/2026 07:44:07 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\Contrato de servicio - API-Firma Digital v1.pdf (Nombre resuelto: Contrato de servicio - API-Firma Digital v1.pdf)
+[08/05/2026 07:44:07 p.m.] Archivo guardado con éxito: Contrato de servicio - API-Firma Digital v1.pdf
+[08/05/2026 07:44:10 p.m.] Petición de firma para: 'Contrato_de_servicio_-_API-Firma_Digital_v1.pdf'
+[08/05/2026 07:44:10 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/Contrato_de_servicio_-_API-Firma_Digital_v1.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/Contrato_de_servicio_-_API-Firma_Digital_v1.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4MzczODUwLCJpYXQiOjE3NzgyODc0NTAsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AWNIM9i8eVP32XtoCDeWT_adbrQakUbCok4ZxdyNixqV66xaKFDvgpw2g-bGRBRKi_Qwl2WXswlWU-FQmWktPdcfAOQUfb_Qjc6SrtyD-7NZmAK_DQdA7cLDapM_k53BuTpaaMNeAmrSqbfY5LmuYBwTDNNIMvgz_JFLpGRErQym6ieP"
+}
+[08/05/2026 07:44:11 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\P98_20260316111012_Licencia00000002-2026.pdf (Nombre resuelto: P98_20260316111012_Licencia00000002-2026.pdf)
+[08/05/2026 07:44:11 p.m.] Archivo guardado con éxito: P98_20260316111012_Licencia00000002-2026.pdf
+[08/05/2026 07:49:22 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\6487185.pdf (Nombre resuelto: 6487185.pdf)
+[08/05/2026 07:49:22 p.m.] Archivo guardado con éxito: 6487185.pdf
+[08/05/2026 07:49:48 p.m.] Petición de firma para: '6487185.pdf'
+[08/05/2026 07:49:49 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/6487185.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/6487185.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc0MTg5LCJpYXQiOjE3NzgyODc3ODksImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.ABHL6QXoHeDYv4WV8U2NZRONqo60cNUuhZlhyEUXM3PKD0EGfwsGTUgwG6ijMWP8VvAGw-NZ-CnWszxeBgQRKWt_Ae-laD55GfqcZx9kbljipPwyMS458c7nB6ZhTAf1wJp9IDjVljHj_T2whX1y6gc6wdfsjs2AYmorIQEOkfs8zS_o"
+}
+[08/05/2026 07:51:12 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\20_Lista.pdf (Nombre resuelto: 20_Lista.pdf)
+[08/05/2026 07:51:12 p.m.] Archivo guardado con éxito: 20_Lista.pdf
+[08/05/2026 07:51:15 p.m.] Petición de firma para: '20_Lista.pdf'
+[08/05/2026 07:51:15 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/20_Lista.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/20_Lista.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc0Mjc1LCJpYXQiOjE3NzgyODc4NzUsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AbSYGK5kImeevUdxWm-_ZIdvMhDgJoul7_yiFBJfBICewe_fi-J_ELS67syxQU2mHRhApmwY0qT0-ss0qZ6Mf75-AFl87DNDr8v0YbM6qRabdBKGFaiMm78MMuZFK14toNRnnO2qd7P26gisUYk7ebulYqjvhZkhlNzBXrLv8pp_9OEk"
+}
+[08/05/2026 07:51:42 p.m.] Intento de descarga. Archivo: 20_Lista.pdf, Project: test, Ruta resuelta: D:\Servicios-PIDE-QA\files\firmados\test\20_Lista[F].pdf
+[08/05/2026 07:51:42 p.m.] ERROR 404: El archivo no existe en la ruta especificada.
+[08/05/2026 08:06:26 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\04_Bases.pdf (Nombre resuelto: 04_Bases.pdf)
+[08/05/2026 08:06:26 p.m.] Archivo guardado con éxito: 04_Bases.pdf
+[08/05/2026 08:06:29 p.m.] Petición de firma para: '04_Bases.pdf'
+[08/05/2026 08:06:29 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/04_Bases.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/04_Bases.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc1MTg5LCJpYXQiOjE3NzgyODg3ODksImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AZRWNFyNGy0IO_RXlSpetB_Bp6t4-Kx2BUE22QtNpUs3aVIuOMRXB-QAVkXu1DtJkot29ODrXzq5eIuca_PAZhmGAfISAx5aMRr6K1e0Fhlodehzh8x7yyLcuaJ4U78kRMdJbylbV7K2B2_knVAnwvjs02EYyhZXvkg8-CwUvopztWgc"
+}
+[08/05/2026 08:06:46 p.m.] Intento de descarga. Archivo: 04_Bases.pdf, Project: test, Ruta resuelta: D:\Servicios-PIDE-QA\files\firmados\test\04_Bases[F].pdf
+[08/05/2026 08:06:46 p.m.] ERROR 404: El archivo no existe en la ruta especificada.
+[08/05/2026 08:06:52 p.m.] Intento de descarga. Archivo: 04_Bases.pdf, Project: test, Ruta resuelta: D:\Servicios-PIDE-QA\files\firmados\test\04_Bases[F].pdf
+[08/05/2026 08:06:52 p.m.] ERROR 404: El archivo no existe en la ruta especificada.
+[08/05/2026 08:11:26 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\test\RD 0111-2026-FISE.pdf (Nombre resuelto: RD 0111-2026-FISE.pdf)
+[08/05/2026 08:11:26 p.m.] Archivo guardado con éxito: RD 0111-2026-FISE.pdf
+[08/05/2026 08:11:31 p.m.] Petición de firma para: 'RD_0111-2026-FISE.pdf'
+[08/05/2026 08:11:31 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/RD_0111-2026-FISE.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/RD_0111-2026-FISE.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc1NDkxLCJpYXQiOjE3NzgyODkwOTEsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AK8zCUhwtBtSofG0__L2-LdthroV-6JV4zIo-SD1gPk6mqkh6Ykpug1a9xoVAQuRQ7e6uceAjuWK4CWuqcddVup0AI0JTgEQjMR5evgoIDTPeRWoCAXT0rdP9w0ONdSOHaePuOpuXZJ0nq6Yl5poam4dLHo230AnNzv5OX8VmHwupGE2"
+}
+[08/05/2026 08:11:38 p.m.] Petición de firma para: 'RD_0111-2026-FISE.pdf'
+[08/05/2026 08:11:38 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/RD_0111-2026-FISE.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/RD_0111-2026-FISE.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc1NDk4LCJpYXQiOjE3NzgyODkwOTgsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.Ae4ZrBjkmR3eKwH7gpz47fXSzJDAWBgDtR_yThRKW1PdbZgeiwfA7iEhOXJYWN7vKlYHhstK7pZvDlQBfvj8f1chAY6PqGpIcIZ1zde-dxxD8LRc0MJGOx3t9jQnbTmH4jajoUHhN9QaX1lvutjc7benekb34S1fDQ7_CaZJHusqV5L8"
+}
+[08/05/2026 08:12:09 p.m.] Petición de firma para: 'RD_0111-2026-FISE.pdf'
+[08/05/2026 08:12:09 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/RD_0111-2026-FISE.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/RD_0111-2026-FISE.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc1NTI5LCJpYXQiOjE3NzgyODkxMjksImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AUpsLhRMhPQJzjniM_UvT47JGBJ_2m6nyXcZRgtM0iuBqeQAj2cxYAO3qiWH_dTKCIc9ZyJo-Cq9nNMGQ6Pvr3MZAbzHrXO2z2LIJp240mjABEku47hBnyQ7LR664SXSiH_-cIW70sUKR5BIOmFDDYIUCXybnNqwypfY4QqgoIWuswGO"
+}
+[08/05/2026 08:12:32 p.m.] Petición de firma para: 'RD_0111-2026-FISE.pdf'
+[08/05/2026 08:12:32 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/RD_0111-2026-FISE.pdf",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/RD_0111-2026-FISE.pdf",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc1NTUyLCJpYXQiOjE3NzgyODkxNTIsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AQg62gp4Rk5eZ98x9SdljeZUpM4ftXJ-cBtn896X07B9fWZEF-FcMmsz_bYNRZeUJuqdM94nhrAx58EDSwrQ5bHrAOA-njbpVTQjtzIWGKryr7tX9b34hrZIwFI--sWH_IMHTTyms1YRlsHkoUQ88YGCSs-f_eyF4Ys08KRjw_FBX9l_"
+}
+[08/05/2026 08:14:01 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\test\3. Convenio conv_talleres MAYO 2026.pdf (Nombre resuelto: 3. Convenio conv_talleres MAYO 2026.pdf)
+[08/05/2026 08:14:01 p.m.] Archivo guardado con éxito: 3. Convenio conv_talleres MAYO 2026.pdf
+[08/05/2026 08:14:05 p.m.] Petición de firma para: '3._Convenio_conv_talleres_MAYO_2026.pdf'
+[08/05/2026 08:14:05 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/3._Convenio_conv_talleres_MAYO_2026.pdf?projectId=test",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/3._Convenio_conv_talleres_MAYO_2026.pdf?projectId=test",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc1NjQ2LCJpYXQiOjE3NzgyODkyNDYsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.Aeyn0IRCnvI91rbpW-7hVPt005fyWTNlmG8Be3aQTNCTtG2X3dYkzlGW7UkN_x1rAL6CFS5tuoVc-zzHUZHZOesYAK4Wp_mJ8gC0rAIt4PxBzYLaBVZNr9IAsAzIoxEWHnMIu9HbDQTHubjxLxqRTbPjzjef0VmAhQxDpHj7T0nqB53L"
+}
+[08/05/2026 08:17:12 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\FORMATO COTIZACIÓN Y DECLARACION JURADA.pdf (Nombre resuelto: FORMATO COTIZACIÓN Y DECLARACION JURADA.pdf)
+[08/05/2026 08:17:12 p.m.] Archivo guardado con éxito: FORMATO COTIZACIÓN Y DECLARACION JURADA.pdf
+[08/05/2026 08:17:16 p.m.] Petición de firma para: 'FORMATO_COTIZACION_Y_DECLARACION_JURADA.pdf'
+[08/05/2026 08:17:16 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/FORMATO_COTIZACION_Y_DECLARACION_JURADA.pdf?projectId=test",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/FORMATO_COTIZACION_Y_DECLARACION_JURADA.pdf?projectId=test",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc1ODM3LCJpYXQiOjE3NzgyODk0MzcsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AQqN_pWRl67zSeiTTSgGUKae4-qjfEntK1AKTkRe-7ipEykVHLiTCKU2mEdw1FtzE0EOvrzNBZh7DmCltXPnSIIGAWI36uSqfooqQeUysQKiqKHiJFMLobYVUp8qi4aZVgfZYFzm4JQIO_C8mB38kfDFVLgcOUvMkpXuQi8ccvyJtqzF"
+}
+[08/05/2026 08:17:32 p.m.] Petición de firma para: 'FORMATO_COTIZACION_Y_DECLARACION_JURADA.pdf'
+[08/05/2026 08:17:32 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/FORMATO_COTIZACION_Y_DECLARACION_JURADA.pdf?projectId=test",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/FORMATO_COTIZACION_Y_DECLARACION_JURADA.pdf?projectId=test",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc1ODUyLCJpYXQiOjE3NzgyODk0NTIsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AJHYfNI5FI9hIDjSZQ1fMkeziQEp6Y_rbQVYlCLnuaBJwkh24m5r4zNEI2QY4Jrr4Mt2i3BEjiK9mLpwS_xDI_3cAaT3dA3dmhtW1w7FXQyOP9fvXYArE-RbvKEwVNAGIl4eNV2BHA4NREqjym6Bsi_fah4oAMyOr5CtgVDkwDGxESK-"
+}
+[08/05/2026 08:22:05 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\test\ITL_0269-2026-FISE.pdf (Nombre resuelto: ITL_0269-2026-FISE.pdf)
+[08/05/2026 08:22:05 p.m.] Archivo guardado con éxito: ITL_0269-2026-FISE.pdf
+[08/05/2026 08:22:08 p.m.] Petición de firma para: 'ITL_0269-2026-FISE.pdf'
+[08/05/2026 08:22:09 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/ITL_0269-2026-FISE.pdf?projectId=test",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/ITL_0269-2026-FISE.pdf?projectId=test",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc2MTI5LCJpYXQiOjE3NzgyODk3MjksImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.APEz3_IDFbxVBV8DmzeH7yYO3GnorAb3s5pdqaU1m25SIi6mZDBD5q8punSmL8AqyrjMSrbNyN97MD38GgjFXPhpAa8QPPeM5ySAASzyAaYqzOACV1h9W4Poi_boh2B9LVn9yXTVMoiDQR77KW8-PJdoVdS_eGnA0PHGtZbnlRa2m3vt"
+}
+[08/05/2026 08:25:01 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\test\COTIZACION.pdf (Nombre resuelto: COTIZACION.pdf)
+[08/05/2026 08:25:01 p.m.] Archivo guardado con éxito: COTIZACION.pdf
+[08/05/2026 08:25:04 p.m.] Petición de firma para: 'COTIZACION.pdf'
+[08/05/2026 08:25:05 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/COTIZACION.pdf?projectId=test",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/COTIZACION.pdf?projectId=test",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc2MzA1LCJpYXQiOjE3NzgyODk5MDUsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.APVW688nQFN5BZRfWZGyWkeehMZ3dJ81XzziKGm8wSF_wZt_c8xsjtvEr8CPUoDsmWSbi3W1GB-2yJEt6MJbK2FaAGLkOybMo6yZqmykBlj1M1ILQgqnUkOoIHcKoz5HQFa2foZPiTMctUewZmVc3si6vmOKhIfHHBtmvcbUDKmK3cQy"
+}
+[08/05/2026 08:25:42 p.m.] Intentando guardar archivo en: D:\Servicios-PIDE-QA\files\doc\test\19_Lista.pdf (Nombre resuelto: 19_Lista.pdf)
+[08/05/2026 08:25:42 p.m.] Archivo guardado con éxito: 19_Lista.pdf
+[08/05/2026 08:25:45 p.m.] Petición de firma para: '19_Lista.pdf'
+[08/05/2026 08:25:46 p.m.] JSON Enviado: {
+  "signatureFormat": "PAdES",
+  "signatureLevel": "B",
+  "signaturePackaging": "enveloped",
+  "documentToSign": "https://serviciospide-qa.promperu.gob.pe/files/doc/19_Lista.pdf?projectId=test",
+  "certificateFilter": ".*",
+  "webTsa": "",
+  "userTsa": "",
+  "passwordTsa": "",
+  "theme": "claro",
+  "visiblePosition": true,
+  "contactInfo": null,
+  "signatureReason": "Soy el autor de este documento",
+  "bachtOperation": false,
+  "oneByOne": true,
+  "signatureStyle": 1,
+  "imageToStamp": "https://serviciospide-qa.promperu.gob.pe/files/imagenes/stamp.png",
+  "stampTextSize": 20,
+  "stampWordWrap": 37,
+  "role": null,
+  "stampPage": 1,
+  "positionx": 20,
+  "positiony": 20,
+  "uploadDocumentSigned": "https://serviciospide-qa.promperu.gob.pe/callback-firma/19_Lista.pdf?projectId=test",
+  "certificationSignature": false,
+  "token": "eyJhbGciOiJFUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IjE2NTUzMjY3MTI3NDEifQ.eyJpc3MiOiJQbGF0YWZvcm1hIE5hY2lvbmFsIGRlIEZpcm1hIERpZ2l0YWwgLSBGaXJtYSBQZXLDuiIsInN1YiI6IkZpcm1hZG9yIiwiZXhwIjoxNzc4Mzc2MzQ2LCJpYXQiOjE3NzgyODk5NDYsImp0aSI6InlqbjFMekdCR0RJd016QTNNVFkzTkRReWMwUEhGbHg5ZGciLCJ2ZXIiOiIxLjAuMCYxLjEuMCIsImVudCI6ImVudGl0eV90eXBlPVNpbiBlc3BlY2lmaWNhciwgZW50aXR5PUNvbWlzacOzbiBkZSBQcm9tb2Npw7NuIGRlbCBQZXLDuiBwYXJhIGxhIEV4cG9ydGFjacOzbiB5IGVsIFR1cmlzbW8sIGluaXRpYWxzPVBST01QRVLDmiwgZG9jdW1lbnQ9MjAzMDcxNjc0NDIiLCJhcHAiOiJTZXJ2aWNpb3MgUElERSBRQSIsImFpZCI6IlJER0MrcmM0V25wWjEyTGFoOFgyZlE2eDAxSnBPbG02LzBoTkI4aHQyR3BXTDh3emRLMEZIV2lVVFF5eDJ3aU0iLCJ0b2siOiJUTlRsNDVvNVg3U2JiR3hSNGwvUnpVakZEVzQwOExGSG9xYnVYK0RvTkwvL1RSZmRvZElOQmZncFlDVjJqVkJidy9tMFo0dkk4cEE2bFU1M3N1TENZdz09IiwibXdzIjoicU9CT3d1MXJxSlJCbmZ5VHdYRDNCaUd4anh2Z2JKK2hNbmpXS09mUGZFUlo1MjR0VnB1czNXQWM0VjJ0TWwxdGVjQ29jcDZPaXdlNjYyRFBRcUdJUVE9PSJ9.AYwPUBzS0TQp1elGCbngGH_C3aFwmVKHUKLat8h0jQjxJlYmyji6YJ_dG_oaeftYxdTVff6UrFQaBmOwcdvwb4PSAYYHQmc1q1KU555WmMCbXGJMOwXkKAnhgDAdOeMAkHLDp7AJnUk5vGORI41Sx8i1_n3til1Gv6xXnCodvAlfWzzU"
+}
