@@ -106,18 +106,18 @@ namespace FIRMA.Application.Services
                 var rutaBase = _configuration["files:ruta_final"] ?? throw new Exception("Falta ruta_final en files");
                 var rutaDestino = string.IsNullOrEmpty(projectId) ? rutaBase : Path.Combine(rutaBase, projectId);
                 
-                // Aseguramos que el archivo firmado tenga el sufijo [R]
-                var fileNameWithR = id;
+                // Aseguramos que el archivo firmado tenga el sufijo [F]
+                var fileNameWithF = id;
                 if (id.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase))
                 {
-                    fileNameWithR = id.Insert(id.Length - 4, "[R]");
+                    fileNameWithF = id.Insert(id.Length - 4, "[F]");
                 }
                 else
                 {
-                    fileNameWithR = id + "[R]";
+                    fileNameWithF = id + "[F]";
                 }
 
-                var filePath = Path.Combine(rutaDestino, fileNameWithR);
+                var filePath = Path.Combine(rutaDestino, fileNameWithF);
                 using (var file = new FileStream(filePath, FileMode.Create))
                 {
                     await fileStream.CopyToAsync(file);
@@ -137,14 +137,14 @@ namespace FIRMA.Application.Services
             if (string.IsNullOrEmpty(rutaBase)) return "";
             var rutaDestino = string.IsNullOrEmpty(projectId) ? rutaBase : Path.Combine(rutaBase, projectId);
             
-            // Buscamos la versión con [R]
-            var fileNameWithR = fileName;
+            // Buscamos la versión con [F]
+            var fileNameWithF = fileName;
             if (fileName.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase))
-                fileNameWithR = fileName.Insert(fileName.Length - 4, "[R]");
+                fileNameWithF = fileName.Insert(fileName.Length - 4, "[F]");
             else
-                fileNameWithR = fileName + "[R]";
+                fileNameWithF = fileName + "[F]";
 
-            return Path.Combine(rutaDestino, fileNameWithR);
+            return Path.Combine(rutaDestino, fileNameWithF);
         }
     }
 }

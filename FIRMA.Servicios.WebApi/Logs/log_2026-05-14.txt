@@ -1,0 +1,13 @@
+[14/05/2026 07:26:11] Guardando en: D:\Servicios-PIDE-QA\files\doc\Informe mensual 14 (1).pdf
+[14/05/2026 07:26:23] Guardando en: D:\Servicios-PIDE-QA\files\doc\RD-0118-2026[F].pdf
+[14/05/2026 07:26:31] Guardando en: D:\Servicios-PIDE-QA\files\doc\RD-0118-2026.pdf
+[14/05/2026 07:28:34] Guardando en: D:\Servicios-PIDE-QA\files\doc\RD_0084-2026-FISE.pdf
+[14/05/2026 07:28:50] Guardando en: D:\Servicios-PIDE-QA\files\doc\RD-0118-2026.pdf
+[14/05/2026 07:33:59] Guardando en: D:\Servicios-PIDE-QA\files\doc\20_Lista.pdf
+[14/05/2026 07:34:06] Guardando en: D:\Servicios-PIDE-QA\files\doc\20_Lista.pdf
+[14/05/2026 07:35:02] Guardando en: D:\Servicios-PIDE-QA\files\doc\RD-0123-2026.pdf
+[14/05/2026 07:36:22] Guardando en: D:\Servicios-PIDE-QA\files\doc\ITL_0309-2026-FISE.pdf
+[07:36:47] DOWNLOAD -> Buscando en: D:\Servicios-PIDE-QA\files\firmados\ITL_0309-2026-FISE[R].pdf
+[14/05/2026 07:37:32] Guardando en: D:\Servicios-PIDE-QA\files\doc\Informe mensual 14 (1).pdf
+[14/05/2026 07:44:14] Guardando en: D:\Servicios-PIDE-QA\files\doc\RD-0123-2026.pdf
+[07:44:35] DOWNLOAD -> Buscando en: D:\Servicios-PIDE-QA\files\firmados\RD-0123-2026[F].pdf

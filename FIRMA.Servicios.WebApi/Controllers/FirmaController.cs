@@ -172,7 +172,61 @@ namespace FIRMA.Servicios.WebApi.Controllers
         }
         #endregion
 
-        #region 4. download
+
+                #region 4. download
+        [HttpPost("donwload")]
+        
+        public IActionResult Download(string? archivo, string? projectId = null)
+        {
+            // Buscamos el archivo en: Parámetro > Formulario > QueryString
+            var finalArchivo = (archivo ?? "").Trim();
+            if (string.IsNullOrEmpty(finalArchivo) && Request.HasFormContentType) finalArchivo = Request.Form["archivo"].ToString();
+            if (string.IsNullOrEmpty(finalArchivo)) finalArchivo = Request.Query["archivo"].ToString();
+            finalArchivo = finalArchivo.Trim();
+
+            // Buscamos el projectId en: Parámetro > Formulario > QueryString
+            var finalProject = (projectId ?? "").Trim();
+            if (string.IsNullOrEmpty(finalProject) && Request.HasFormContentType) finalProject = Request.Form["projectId"].ToString();
+            if (string.IsNullOrEmpty(finalProject)) finalProject = Request.Query["projectId"].ToString();
+            finalProject = finalProject.Trim();
+
+            try
+            {
+                if (string.IsNullOrEmpty(finalArchivo)) return BadRequest("El nombre del archivo es obligatorio.");
+
+                // Obtenemos la ruta física (el servicio ya pone el [F])
+                var path = _firmaService.GetDownloadUrl(finalArchivo, finalProject);
+                
+                // Fallback: Si no existe en el proyecto, buscamos en la raíz
+                if (!System.IO.File.Exists(path) && !string.IsNullOrEmpty(finalProject))
+                {
+                    path = _firmaService.GetDownloadUrl(finalArchivo, null);
+                }
+
+                WriteLog($"DOWNLOAD -> Buscando en: {path}");
+
+                if (string.IsNullOrEmpty(path) || !System.IO.File.Exists(path))
+                {
+                    WriteLog($"DOWNLOAD -> NO ENCONTRADO en ninguna ruta.");
+                    return NotFound($"No se encuentra el archivo '{finalArchivo}' con sufijo [F] en el sistema.");
+                }
+
+                // Forzamos el nombre de descarga para que el navegador lo vea con [F]
+                string downloadName = Path.GetFileName(path);
+                var fileBytes = System.IO.File.ReadAllBytes(path);
+                
+                return File(fileBytes, "application/pdf", downloadName);
+            }
+            catch (Exception ex)
+            {
+                WriteLog($"DOWNLOAD -> ERROR: {ex.Message}");
+                return StatusCode(500, "Error interno al procesar la descarga.");
+            }
+        }
+        #endregion
+        
+        #region 4. download (Legacy)
+        /*
         [HttpGet("download")]
         [HttpPost("donwload")] // Mantenemos el error de dedo por compatibilidad
         public IActionResult Download(string archivo, string? projectId = null)
@@ -192,6 +246,7 @@ namespace FIRMA.Servicios.WebApi.Controllers
                 return StatusCode(500, ex.Message);
             }
         }
+        */
         #endregion
 
         #region 5. callback-firma
@@ -212,5 +267,17 @@ namespace FIRMA.Servicios.WebApi.Controllers
             }
         }
         #endregion
+
+        private void WriteLog(string message)
+        {
+            try
+            {
+                var logsDir = Path.Combine(Directory.GetCurrentDirectory(), "Logs");
+                if (!Directory.Exists(logsDir)) Directory.CreateDirectory(logsDir);
+                var logPath = Path.Combine(logsDir, $"log_{DateTime.Now:yyyy-MM-dd}.txt");
+                System.IO.File.AppendAllText(logPath, $"[{DateTime.Now:HH:mm:ss}] {message}\n");
+            }
+            catch { /* Ignorar errores de log */ }
+        }
     }
 }
